@@ -1,0 +1,48 @@
+{
+  "slug": "20261201-simple-machine",
+  "subject": "Simple machine",
+  "hook": "SIMPLE MACHINE IS NOT WHAT YOU THINK",
+  "angle": "The six classical simple machines are not the ultimate building blocks of all machinery, as modern machine theory has moved beyond this Renaissance-era conception to analyze machines as kinematic chains.",
+  "angle_verdict": "agree",
+  "countdown": false,
+  "countdown_arm": "without",
+  "angle_support": [
+    "modern mechanics has moved beyond the view of the simple machines as the ultimate building blocks of which all machines are composed",
+    "Modern machine theory analyzes machines as kinematic chains composed of elementary linkages called kinematic pairs."
+  ],
+  "is_person": false,
+  "topic_source": "famous",
+  "trending_on": [],
+  "title": "Why The Six Simple Machines Are Wrong",
+  "description": "We are taught that six simple machines form the basis of all technology. However, modern engineering has moved past this Renaissance view toward the study of kinematic chains and linkages.",
+  "tags": [
+    "engineering",
+    "physics",
+    "mechanics",
+    "science",
+    "technology"
+  ],
+  "narration": "SIMPLE MACHINE IS NOT WHAT YOU THINK You picture six classical building blocks: the lever, wheel, pulley, wedge, screw, and inclined plane. It was a useful Renaissance-era conception for understanding basic force amplification. But engineering has moved far beyond this limited list. You assume these are the ultimate foundations of all machinery. They are not. Modern machine theory has completely abandoned this simplistic categorization. By the late nineteenth century, engineer Franz Reuleaux identified hundreds of distinct machine elements. Today, we analyze complex devices not as stacks of six parts, but as kinematic chains. These are systems of elementary linkages called kinematic pairs. This approach captures the dynamic sophistication of modern robotics and industrial systems that these archaic categories simply cannot describe. The classical six are just a historical relic in the face of modern kinematic chain theory.",
+  "built_at": "2026-12-01T09:46:37.645223+00:00",
+  "status": "published",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "url": ""
+    }
+  ],
+  "credits": "Image credits:\n- machine, gears, metal, old, wheel, industry, ind by TungArt7 (Pixabay Licence) via Pixabay\n- Ancient Meets Modern Cityscape by Coverr (Coverr Licence) via Coverr\n- Trees near a castle  by Coverr (Coverr Licence) via Coverr\n- painting, drawing, colors, design, brush, artist by Vimeo-Free-Videos (Pixabay Licence) via Pixabay\n- candle, animated, blow off, party, birthday, fla by Vimeo-Free-Videos (Pixabay Licence) via Pixabay\n- pin, precision, technology, tech, computer, ai,  by Dimitri_K (Pixabay Licence) via Pixabay\n- coffee, hot drink, coffee pot, enjoyment, drink, by NickyPe (Pixabay Licence) via Pixabay\n- Big Clockfaces of the Munttoren ('Mint Tower') i by Arjan Richter (CC BY) via Openverse\n- chart, diagram, pie chart, statistics, browsing by devidbrosme (Pixabay Licence) via Pixabay\n- DSC00545 - Sheffield Hand Car by archer10 (Dennis) (CC BY-SA) via Openverse\n- Ethyl by dok1 (CC BY) via Openverse\n- robot, animation, technology, machine, industry, by PIRO4D (Pixabay Licence) via Pixabay\n- seoul, hangang river, yeouido, national assembly by YounStudios (Pixabay Licence) via Pixabay\n- atoms, electrons, logo, logo animation, advertis by PIRO4D (Pixabay Licence) via Pixabay\n- robot, robotics, manufacturing, tech, technology by Dimitri_K (Pixabay Licence) via Pixabay\n- robot, poor, move, rendering, simulation, produc by PIRO4D (Pixabay Licence) via Pixabay\n- aged, beautiful wallpaper, bookcase, books, book by AnnieSpratt (Pixabay Licence) via Pixabay\n- Kraków past and present (11) by bazylek100 (CC BY) via Openverse\n- Christopher Wray Lighting - door - moving detail by ell brown (CC BY) via Openverse",
+  "duration": 48.489649,
+  "yt_tags": [
+    "engineering",
+    "physics",
+    "mechanics",
+    "science",
+    "technology",
+    "simple machine",
+    "shorts"
+  ],
+  "youtube_id": "j5XKZr0zuq4",
+  "watch_url": "https://youtube.com/shorts/j5XKZr0zuq4",
+  "thumbnail": "set"
+}
