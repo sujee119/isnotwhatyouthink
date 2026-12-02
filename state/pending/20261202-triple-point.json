@@ -1,0 +1,47 @@
+{
+  "slug": "20261202-triple-point",
+  "subject": "Triple point",
+  "hook": "TRIPLE POINT IS NOT WHAT YOU THINK",
+  "angle": "Since the 2019 redefinition of the SI, the kelvin is no longer defined by the triple point of water – it’s now defined by an exact value of the Boltzmann constant, making the water triple point just an experimentally measured reference",
+  "angle_verdict": "agree",
+  "countdown": true,
+  "countdown_arm": "with",
+  "angle_support": [
+    "\"Before 2019, the triple point of water was used to define the kelvin... the kelvin was defined so that the triple point of water is exactly 273.16 K, but that changed with the 2019 revision of the SI, where the kelvin was redefined so that the Boltzmann constant is exactly 1.380649×10−23 J⋅K−1\"",
+    "\"Following the 2019 revision of the SI, the value of the triple point of water is no longer used as a defining point. However, its empirical value remains important...\""
+  ],
+  "is_person": false,
+  "topic_source": "famous",
+  "trending_on": [],
+  "title": "Why the Kelvin No Longer Relies on Water’s Triple Point",
+  "description": "The 2019 SI revision swapped the kelvin’s definition from water’s triple point to an exact Boltzmann constant. Now the water triple point is a measured reference, essential for calibration but not a definition.",
+  "tags": [
+    "kelvin",
+    "triple point",
+    "boltzmann constant",
+    "si units",
+    "temperature"
+  ],
+  "narration": "TRIPLE POINT IS NOT WHAT YOU THINK You assume the kelvin is anchored to water’s triple point, the exact 273.16 K marker. In reality, the 2019 SI overhaul replaced that anchor with a fixed Boltzmann constant, turning the water triple point into an experimental reference for practical measurements in laboratories worldwide today still. Before 2019 the kelvin was defined so that the triple point of water equals exactly 273.16 K. The 2019 revision fixed the Boltzmann constant at 1.380649 × 10⁻²³ J·K⁻¹, making the kelvin derived from that constant. Consequently the water triple point is now measured as 273.16 ± 0.0001 K, no longer an exact defining value. It remains a key calibration point for ITS‑90 and for high‑precision thermometry, but its value now carries experimental uncertainty. This shift also aligns temperature with fundamental physics. Water’s triple point now calibrates temperature, not defines the kelvin. It serves as a practical reference for instruments worldwide.",
+  "built_at": "2026-12-02T08:20:50.622854+00:00",
+  "status": "published",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "url": ""
+    }
+  ],
+  "credits": "Image credits:\n- File:Gan zi wu sequence in the points of the yan by unknown (CC BY) via Openverse\n- statue of liberty, liberty, statue, freedom, ame by Activedia (Pixabay Licence) via Pixabay\n- waterfall, ice, water, melting, cold, spring, la by Gylfi (Pixabay Licence) via Pixabay\n- mathematics, albert einstein, blackboard, math,  by UniverseUnique (Pixabay Licence) via Pixabay\n- quality, test, control, industry, plant, lab, pr by PrakashChavda (Pixabay Licence) via Pixabay\n- fever measure, pension, fever, ear, medicine, he by Filmbetrachter (Pixabay Licence) via Pixabay\n- weight, libra, weigh, old, kilogram, rust, metal by Momentmal (Pixabay Licence) via Pixabay\n- clock, clockwork, time, time display, clock face by PIRO4D (Pixabay Licence) via Pixabay\n- diamonds, jewels, rain, falling, wealth, value,  by Vimeo-Free-Videos (Pixabay Licence) via Pixabay\n- science, school, math, lab, learn, geometry, mat by tommyvideo (Pixabay Licence) via Pixabay\n- scientist, laboratory, lab, blue-collar by EqualStock (Pixabay Licence) via Pixabay\n- solar panel, solar energy, photovoltaic, solar p by Vale_Photography (Pixabay Licence) via Pixabay\n- solar panel, solar energy, photovoltaic, solar p by Vale_Photography (Pixabay Licence) via Pixabay\n- guitarist, acoustic guitar, musical instrument,  by Coverr-Free-Footage (Pixabay Licence) via Pixabay\n- valve, oil, gauge, technology, metal, pipes, die by GreenCardShow (Pixabay Licence) via Pixabay\n- cell phone, internet, technology by Henhen1 (Pixabay Licence) via Pixabay\n- sea, ocean, beach, water, seascape, shore, coast by Mario_Krimer (Pixabay Licence) via Pixabay\n- glacier, snow, nature, ice, cold, arctic, sky, i by Gylfi (Pixabay Licence) via Pixabay\n- social media, smart phone, mobile, internet, tec by Activedia (Pixabay Licence) via Pixabay",
+  "duration": 54.15599,
+  "yt_tags": [
+    "kelvin",
+    "triple point",
+    "boltzmann constant",
+    "si units",
+    "temperature",
+    "shorts"
+  ],
+  "youtube_id": "e3Q_-Tap1ec",
+  "watch_url": "https://youtube.com/shorts/e3Q_-Tap1ec",
+  "thumbnail": "set"
+}
