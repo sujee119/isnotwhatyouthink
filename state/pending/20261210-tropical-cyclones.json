@@ -1,0 +1,64 @@
+{
+  "slug": "20261210-tropical-cyclones",
+  "subject": "Tropical cyclones",
+  "hook": "TROPICAL CYCLONES IS NOT WHAT YOU THINK",
+  "angle": "Tropical cyclones are physically incapable of crossing the equator; in recorded history, not a single hurricane or typhoon has ever been observed moving from one hemisphere to the other.",
+  "angle_verdict": "agree",
+  "countdown": false,
+  "countdown_arm": "without",
+  "angle_support": [
+    "No cyclone has ever been observed crossing the equator",
+    "It goes to exactly zero at the equator, which means that it’s almost impossible for a cyclone to spin-up [develop] there."
+  ],
+  "is_person": false,
+  "topic_source": "trends",
+  "trending_on": [
+    "tropical cyclones"
+  ],
+  "title": "Why Hurricanes Never Cross the Equator",
+  "description": "Tropical cyclones are physically bound to their own hemispheres due to the Earth's rotation. Discover why even the strongest storms cannot cross the equator and why they would have to reverse their spin to do so.",
+  "tags": [
+    "hurricane",
+    "typhoon",
+    "meteorology",
+    "physics",
+    "equator",
+    "coriolis"
+  ],
+  "narration": "TROPICAL CYCLONES IS NOT WHAT YOU THINK You imagine these massive storms as unstoppable giants that can wander anywhere across the open ocean. You see a hurricane and assume it could keep drifting south until it hits the other side of the world. But that is physically impossible. They are prisoners of their own hemisphere. In the history of weather tracking, not one hurricane or typhoon has ever crossed the equator. It comes down to physics. The Earth’s rotation creates the Coriolis force, which makes storms spin clockwise in the south and counter-clockwise in the north. This force vanishes to zero right at the center line. Without it, rotation collapses. Even when twin storms like Kaani and Bertrand sit on either side like interlocking cogs, they cannot bridge the gap. Kaani came within ninety miles of the line, but the physics of our rotating planet forced it to turn back. A storm that crosses the line would have to stop spinning and start again in the opposite direction.",
+  "built_at": "2026-12-10T16:21:00.797743+00:00",
+  "status": "published",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "url": ""
+    },
+    {
+      "kind": "origin",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean"
+    },
+    {
+      "kind": "trend-news",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean"
+    },
+    {
+      "kind": "trend-news",
+      "url": "https://www.perthnow.com.au/wa/weather/wet-christmas-on-the-cards-for-south-west-wa-spurred-on-by-rare-twin-tropical-cyclones-in-the-indian-ocean-c-23280044"
+    }
+  ],
+  "credits": "Image credits:\n- hurricane, cyclone, storm, tropical-cyclone, eye by MrBeliever (Pixabay Licence) via Pixabay\n- Storm in Vilnius, Lithuania by Coverr (Coverr Licence) via Coverr\n- Back View of Man Skipping Rocks into the Ocean by Coverr (Coverr Licence) via Coverr\n- Man in Baseball Hat and Sunglasses Standing by t by Coverr (Coverr Licence) via Coverr\n- Earth, globe, planet, digital, technology, anima by bellergy (Pixabay Licence) via Pixabay\n- Earth, globe, planet, world, rotation, rotating, by TBIT (Pixabay Licence) via Pixabay\n- mathematics, equation, chalkboard, formula, phys by UniverseUnique (Pixabay Licence) via Pixabay\n- atom, electron, nucleus, orbit, atomic-model, at by videoplasty (Pixabay Licence) via Pixabay\n- radar, radar-screen, sweep, scanning, sonar, nav by TH-DARK-Media (Pixabay Licence) via Pixabay\n- antique-map, old-map, cartography, geography, hi by tarlamu (Pixabay Licence) via Pixabay\n- antique book, old book, reading, page-turning, h by AttilaPergel (Pixabay Licence) via Pixabay\n- Earth, planet, globe, light bulb, lamp, environm by PIRO4D (Pixabay Licence) via Pixabay\n- ring, arrow, circular-arrow, cycle, rotation, re by geralt (Pixabay Licence) via Pixabay\n- Orca mother and calf gliding underwater in clear by Coverr (Coverr Licence) via Coverr\n- smoke, smoke-overlay, vapor, mist, fog, smoke-pl by Sety_SB_Films (Pixabay Licence) via Pixabay\n- smoke, smoke ring, vapor, cloud, plume, vortex,  by sacral75 (Pixabay Licence) via Pixabay\n- gear, cogwheel, mechanism, machinery, metal, ind by olenchic (Pixabay Licence) via Pixabay\n- gear, cogwheel, mechanism, machinery, rotation,  by olenchic (Pixabay Licence) via Pixabay\n- Aerial shot of Fanal Madeira Island by Coverr (Coverr Licence) via Coverr\n- Families at the park by Coverr (Coverr Licence) via Coverr\n- Hurricane symbol by futureatlas.com (CC BY) via Openverse\n- American homes and gardens (1912) (17969207588). by Internet Archive Book Images (No restrictions) via Wikimedia Commons",
+  "duration": 58.856315,
+  "yt_tags": [
+    "hurricane",
+    "typhoon",
+    "meteorology",
+    "physics",
+    "equator",
+    "coriolis",
+    "tropical cyclones",
+    "shorts"
+  ],
+  "youtube_id": "Ve4Oh3W5n0E",
+  "watch_url": "https://youtube.com/shorts/Ve4Oh3W5n0E",
+  "thumbnail": "set"
+}
