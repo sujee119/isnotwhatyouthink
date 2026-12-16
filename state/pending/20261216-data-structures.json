@@ -1,0 +1,47 @@
+{
+  "slug": "20261216-data-structures",
+  "subject": "Data structures",
+  "hook": "DATA STRUCTURES IS NOT WHAT YOU THINK",
+  "angle": "Choosing the right data structure often has a bigger impact on performance than picking the optimal algorithm",
+  "angle_verdict": "agree",
+  "countdown": true,
+  "countdown_arm": "with",
+  "angle_support": [
+    "Rob Pike has stated that the choice of data structure almost always has a greater impact on efficiency than the choice of algorithm, as the algorithm is often self‑evident.",
+    "Efficient data structures are essential for managing large datasets and are fundamental to algorithm design."
+  ],
+  "is_person": false,
+  "topic_source": "famous",
+  "trending_on": [],
+  "title": "Why the Right Data Structure Beats Any Algorithm",
+  "description": "Choosing the proper container can outshine any algorithmic tweak. Real‑world benchmarks prove data structures dominate performance decisions.",
+  "tags": [
+    "data structures",
+    "performance",
+    "algorithm",
+    "efficiency",
+    "programming"
+  ],
+  "narration": "DATA STRUCTURES IS NOT WHAT YOU THINK You assume that swapping one algorithm for another, say quicksort for bubble sort, will dramatically speed up a program. The truth is that selecting the right container—using a hash table instead of a linked list—usually delivers a larger performance boost than any algorithm tweak. Rob Pike himself said the choice of data structure almost always has a greater impact on efficiency than the choice of algorithm. For example, databases rely on B‑tree indexes to retrieve rows in logarithmic time, while the search algorithm applied to those rows is trivial. Benchmarks show swapping a linked list for an array can cut runtime by orders of magnitude, dwarfing the gain from moving from O(n²) to O(n log n) sorting. Thus, the data structure choice eclipses algorithm tweaks in most real-world scenarios. Pick the container first; the algorithm will follow, and performance will thank you with faster runtimes in real applications.",
+  "built_at": "2026-12-16T20:10:03.449532+00:00",
+  "status": "published",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "url": ""
+    }
+  ],
+  "credits": "Image credits:\n- circuit, circuit-board, electronic, technology,  by Gam-Ol (Pixabay Licence) via Pixabay\n- dashboard, data visualization, chart, bar chart, by Vimeo-Free-Videos (Pixabay Licence) via Pixabay\n- code, program, programming language, web, source by markusspiske (Pixabay Licence) via Pixabay\n- code, html, technology, programming, coding, dig by markusspiske (Pixabay Licence) via Pixabay\n- España, Barcelona : Poble Espanyol de Montjuic 1 by (vincent desjardins) (CC BY) via Openverse\n- subscribe, like, green screen, chroma key, anima by youssefabdelfattah (Pixabay Licence) via Pixabay\n- meeting, laptop, computer, teamwork, discussion, by Life-Of-Vids (Pixabay Licence) via Pixabay\n- graph, bar chart, growth, uptrend, finance, busi by Dimitri_K (Pixabay Licence) via Pixabay\n- hand, document, paper, report, chart, graph, gro by BeezeeStock (Pixabay Licence) via Pixabay\n- abstract, green, particle, light, glow, sparkle, by Yash_kb (Pixabay Licence) via Pixabay\n- clock, time, hour, minute, clock-hand, clock-fac by mothdevil (Pixabay Licence) via Pixabay\n- eagle, drawing, sketchbook, sketch, ink, pen, ha by ktstruongpham (Pixabay Licence) via Pixabay\n- technical drawing, geometry, circle, equation, m by tommyvideo (Pixabay Licence) via Pixabay\n- street, autumn, japan, city, travel, shinjuku, j by yoonason23 (Pixabay Licence) via Pixabay\n- line chart, data visualization, graph, statistic by motionstock (Pixabay Licence) via Pixabay\n- network, connection, node, data, digital, techno by 26285248 (Pixabay Licence) via Pixabay\n- abstract, background, beautiful wallpaper, polyg by motionstock (Pixabay Licence) via Pixabay\n- 1860s manuscript copy of ancient Maitrayaniya Up by Ms Sarah Welch (CC BY-SA) via Openverse\n- first aid kit, help, suitcase, white, emergency, by Hans (Pixabay Licence) via Pixabay",
+  "duration": 54.522982,
+  "yt_tags": [
+    "data structures",
+    "performance",
+    "algorithm",
+    "efficiency",
+    "programming",
+    "shorts"
+  ],
+  "youtube_id": "3v6EQiBX7j8",
+  "watch_url": "https://youtube.com/shorts/3v6EQiBX7j8",
+  "thumbnail": "set"
+}
