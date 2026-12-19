@@ -1,0 +1,46 @@
+{
+  "slug": "20261219-brain-maturity",
+  "subject": "Brain maturity",
+  "hook": "BRAIN MATURITY IS NOT WHAT YOU THINK",
+  "angle": "The common belief that the brain finishes maturing at age 25 is not a biological milestone, but an arbitrary estimate from a researcher whose initial imaging study simply stopped scanning participants around age 20. Real brain maturation shows no sharp cutoff at 25, with major network organization continuing into the early thirties.",
+  "angle_verdict": "agree",
+  "countdown": true,
+  "countdown_arm": "manual",
+  "angle_support": [
+    "It originated from the research of neuroscientist Jay Giedd, who, when speaking to Time magazine, speculatively expressed a desire to have continued his studies on brain development, which ended at age 18 to 20 and found the brain still developing at those points, all the way to age 25.",
+    "A major study (2025) identifies distinct developmental epochs in brain network organization across the lifespan, showing that maturation unfolds in phases with a prolonged and dynamic period extending into the early 30s rather than ending in the mid-20s. They found an epoch of 9–32 years of age."
+  ],
+  "is_person": false,
+  "topic_source": "wikipedia",
+  "trending_on": [],
+  "title": "The 25‑Year Brain Myth: How a Guess Became a Rule",
+  "description": "The belief that the brain fully matures at 25 stems from a speculative estimate, not a biological cutoff. New research shows brain networks keep reorganizing well into the early thirties, debunking the fixed age myth.",
+  "tags": [
+    "brain",
+    "development",
+    "myth",
+    "neuroscience"
+  ],
+  "narration": "BRAIN MATURITY IS NOT WHAT YOU THINK You assume the brain stops developing at twenty‑five, like a hard‑wired deadline. In reality the number came from a researcher who only followed participants until about twenty, then guessed a cutoff that never appeared in the data or any clear physiological marker to support it. Giedd’s landmark 1999 MRI series tracked 145 volunteers only up to ages eighteen‑twenty, and when asked for a ceiling he offered twenty‑five as a rough guess. Subsequent work, such as a 2025 longitudinal analysis of brain network architecture, defined a developmental epoch spanning ages nine to thirty‑two, confirming structural and functional re‑ordering well beyond the mid‑twenties in the population overall. A 2023 study measured neural signal latency, finding reductions continuing until roughly thirty‑five, underscoring ongoing maturation. Brain development keeps wiring itself past twenty‑five, so age alone doesn’t set the maturity clock for anyone ever.",
+  "built_at": "2026-12-19T08:17:11.801648+00:00",
+  "status": "published",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Brain_matures_at_25_myth"
+    }
+  ],
+  "credits": "Image credits:\n- computed tomography, CT scan, skull, cranium, he by NeuroPixels (Pixabay Licence) via Pixabay\n- coffee, woman, outdoors, relaxation, mug, sky, c by Engin_Akyurt (Pixabay Licence) via Pixabay\n- Hadfield for the Holidays! by jurvetson (CC BY) via Openverse\n- analog clock, wall clock, time, time zone, world by tommyvideo (Pixabay Licence) via Pixabay\n- network, connection, data, technology, digital,  by NewHumanDesigns (Pixabay Licence) via Pixabay\n- computer, code, binary, programming, software, d by tommyvideo (Pixabay Licence) via Pixabay\n- Earth, globe, planet, world, rotation, rotating, by TBIT (Pixabay Licence) via Pixabay\n- doctor, radiologist, brain, MRI, brain scan, med by Hassas_Arts (Pixabay Licence) via Pixabay\n- man, animated character, confusion, confused, qu by videoplasty (Pixabay Licence) via Pixabay\n- brain, human brain, anatomy, neuroscience, psych by olenchic (Pixabay Licence) via Pixabay\n- brain, synapses, neurons, mind, head, human, sci by Ahsan-Ashraf (Pixabay Licence) via Pixabay\n- astronomy, astronomer, telescope, Galileo Galile by NASA-Imagery (Pixabay Licence) via Pixabay\n- world map, satellite, tracking, surveillance, ra by tommyvideo (Pixabay Licence) via Pixabay\n- crowd, pedestrian, walking, motion, person, man, by Photoman61 (Pixabay Licence) via Pixabay\n- heart, ecg, heartbeat, medical, health, care, ek by F1Digitals (Pixabay Licence) via Pixabay\n- QPCR results - amplification plot and melting cu by Helixitta (CC BY-SA) via Openverse\n- Belfast City Council Seat Share by Year 1973-202 by LQ192 (CC BY-SA 4.0) via Wikimedia Commons\n- cardiology, heart, circulation, health, medical, by F1Digitals (Pixabay Licence) via Pixabay\n- Looking at a watch by Coverr (Coverr Licence) via Coverr",
+  "duration": 51.522982,
+  "yt_tags": [
+    "brain",
+    "development",
+    "myth",
+    "neuroscience",
+    "brain maturity",
+    "shorts"
+  ],
+  "youtube_id": "lXxjdtCmTgI",
+  "watch_url": "https://youtube.com/shorts/lXxjdtCmTgI",
+  "thumbnail": "set"
+}
