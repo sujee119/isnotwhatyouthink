@@ -1,0 +1,50 @@
+{
+  "slug": "20261224-curl",
+  "subject": "Curl",
+  "hook": "CURL IS NOT WHAT YOU THINK",
+  "angle": "The software tool cURL achieves object-oriented features like polymorphism and method dispatch in the C language by using clever macro hacks and variadic function argument checking based on enum ranges.",
+  "angle_verdict": "agree",
+  "countdown": true,
+  "countdown_arm": "manual",
+  "angle_support": [
+    "curl is actually all built around generic functions. Generic functions that C doesn’t have. Method dispatch simulation is pretty good though, all things considered.",
+    "Whenever curl_easy_setopt gets a method key, it already knows what kind of argument to expect. For the virtue of its value belonging in a range!"
+  ],
+  "is_person": false,
+  "topic_source": "hn",
+  "trending_on": [],
+  "title": "How cURL Fakes Object-Oriented Code",
+  "description": "Discover how the cURL library implements polymorphism and method dispatching in C using clever macro tricks and clever enum-based type checking. It turns out the library is far more complex than a standard data transfer tool.",
+  "tags": [
+    "curl",
+    "programming",
+    "c",
+    "software",
+    "engineering"
+  ],
+  "narration": "CURL IS NOT WHAT YOU THINK You picture a simple tool for transferring data across networks. You assume it is just a basic utility written in standard C. It is actually a masterclass in architectural deception. It uses clever macro hacks to force object-oriented behaviors into a language that lacks them. The library simulates method dispatching by using enum keys like CURLOPT to select functions. It achieves polymorphism through variadic argument fetching. To enforce argument counts, it uses tautological macros that wrap functions, ensuring exact inputs. It even manages type checking by assigning specific ranges to its enum values. The position of an option in that enumeration effectively acts as a type tag, allowing the system to validate complex inputs without ever needing formal objects. C code can mimic advanced structures, provided you are willing to use enough clever, ugly hacks.",
+  "built_at": "2026-12-24T00:36:24.917156+00:00",
+  "status": "published",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "url": ""
+    },
+    {
+      "kind": "origin",
+      "url": "https://aartaka.me/curl.html"
+    }
+  ],
+  "credits": "Image credits:\n- hello, world, retro, monitor, programming, compu by Cliply (Pixabay Licence) via Pixabay\n- motherboard, computer-hardware, expansion-slot,  by tommyvideo (Pixabay Licence) via Pixabay\n- Connecting the Network: Woman Setting Up Router by Coverr (Coverr Licence) via Coverr\n- abstract, animation, background, blue, cyan, dig by u_rrc9sha8eq (Pixabay Licence) via Pixabay\n- network, cable, switch, uniﬁ, light, technology, by computergottyt (Pixabay Licence) via Pixabay\n- Sholes' Type Writer. (1872) by Eric Fischer (CC BY) via Openverse\n- computer, terminal, command-line, code, programm by anaPspain (Pixabay Licence) via Pixabay\n- glitch, code, programming, hacker, data, technol by Ceos_Stock (Pixabay Licence) via Pixabay\n- binary-code, digit, zero, one, data, programming by Prawny (Pixabay Licence) via Pixabay\n- architectural plan, site plan, blueprint, buildi by AlexKopeykin (Pixabay Licence) via Pixabay\n- digital, space, fantasy, light, fractal, laser,  by tommyvideo (Pixabay Licence) via Pixabay\n- couple, holding-hands, love, romance, silhouette by ghasoub (Pixabay Licence) via Pixabay\n- code, programming, system, failure, computer, sc by voltamax (Pixabay Licence) via Pixabay\n- hacker, criminal, hoodie, balaclava, cybercrime, by Matias_Luge (Pixabay Licence) via Pixabay\n- puzzle, puzzling, game, play, people, girl, woma by Coverr-Free-Footage (Pixabay Licence) via Pixabay\n- typewriter, vintage, antique, writing, keyboard, by YerySR (Pixabay Licence) via Pixabay\n- computer, technology, digital, internet, scifi,  by Ambient_Nature_Atmosphere (Pixabay Licence) via Pixabay\n- glitch, data, code, retro, hacker, programming,  by Ceos_Stock (Pixabay Licence) via Pixabay\n- source code, development, programming, typing, s by Coverr-Free-Footage (Pixabay Licence) via Pixabay\n- programming, source code, JavaScript, coding, so by ninosouza (Pixabay Licence) via Pixabay\n- digital rain, code, digit, number, letter, symbo by viziter (Pixabay Licence) via Pixabay\n- Blender add empty.jpg by John Whelan (GPL) via Wikimedia Commons\n- Coding developer  by Coverr (Coverr Licence) via Coverr\n- construction, building-site, construction-worker by mplace_911 (Pixabay Licence) via Pixabay\n- owl, bird, wings, feathers, forest, predator, ra by dlabiebrzy (Pixabay Licence) via Pixabay\n- Attachments for power tools by Coverr (Coverr Licence) via Coverr\n- keyboard, hands, typing, computer, mouse, writin by Coverr-Free-Footage (Pixabay Licence) via Pixabay",
+  "duration": 49.85599,
+  "yt_tags": [
+    "curl",
+    "programming",
+    "software",
+    "engineering",
+    "shorts"
+  ],
+  "youtube_id": "sa9nuoPwmr4",
+  "watch_url": "https://youtube.com/shorts/sa9nuoPwmr4",
+  "thumbnail": "set"
+}
