@@ -1,0 +1,54 @@
+{
+  "slug": "20261230-lotus-1-2-3",
+  "subject": "Lotus 1-2-3",
+  "hook": "LOTUS 1-2-3 IS NOT WHAT YOU THINK",
+  "angle": "The success of Lotus 1-2-3 wasn't just technical; it used an ingenious anti-piracy system that relied on deliberate disk errors to \"sign\" software to an owner, shaming pirates by displaying the original purchaser's name every time the program launched.",
+  "angle_verdict": "agree",
+  "countdown": false,
+  "countdown_arm": "without",
+  "angle_support": [
+    "The Install disk was shipped with a bad sector belonging to a special hidden file which was only used for copy protection purposes.",
+    "1-2-3 installed from copied disks prominently showed the name of the original owner every time the spreadsheet was started."
+  ],
+  "is_person": false,
+  "topic_source": "hn",
+  "trending_on": [],
+  "title": "The Brutal Way Lotus 1-2-3 Stopped Piracy",
+  "description": "Discover how Lotus 1-2-3 used ingenious disk-signature technology and psychological shame to combat software piracy in the 1980s.",
+  "tags": [
+    "lotus",
+    "software",
+    "history",
+    "retro",
+    "computing",
+    "technology"
+  ],
+  "narration": "LOTUS 1-2-3 IS NOT WHAT YOU THINK You picture a software giant winning through purely technical superiority. You assume their success was just about features or speed. It was actually closer to a psychological battlefield. Lotus relied on a clever, devious anti-piracy scheme that turned every unauthorized user into a walking, shamed advertisement. Their installation media featured a deliberately corrupted sector that standard hardware could not replicate. During setup, users had to sign the disk with their name and serial number. Once signed, the software permanently embedded this identity. If you pirated a copy, the program proudly displayed the original owner's name every single time it launched, making the thief’s illegal status perfectly visible to anyone looking at their screen. By shaming the pirate, they turned a simple technical error into a powerful tool for compliance.",
+  "built_at": "2026-12-30T01:22:31.609364+00:00",
+  "status": "published",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "url": ""
+    },
+    {
+      "kind": "origin",
+      "url": "https://www.os2museum.com/wp/lotus-1-2-3-r3-copy-protection/"
+    }
+  ],
+  "credits": "Image credits:\n- Man puts away his laptop and reads a newspaper by Coverr (Coverr Licence) via Coverr\n- dj, music, sound, note, equipment, audio, party, by tommyvideo (Pixabay Licence) via Pixabay\n- office, computer, work, desk, technology, progra by blackmarketmusic (Pixabay Licence) via Pixabay\n- printed-circuit-board, electronics, electronic-c by nanoslavic (Pixabay Licence) via Pixabay\n- printed circuit board, motherboard, electronics, by nanoslavic (Pixabay Licence) via Pixabay\n- MacBook keyboard by Coverr (Coverr Licence) via Coverr\n- chess, strategy, board game, chessboard, pieces, by OrcaTec (Pixabay Licence) via Pixabay\n- Office building by Coverr (Coverr Licence) via Coverr\n- heart, padlock, keyhole, love, security, protect by 44276297 (Pixabay Licence) via Pixabay\n- computer keyboard, typing, hand, finger, woman,  by Coverr-Free-Footage (Pixabay Licence) via Pixabay\n- Floppy Diskovery by BinaryApe (CC BY) via Openverse\n- video, recording, cinema, camera, technology, mo by ninosouza (Pixabay Licence) via Pixabay\n- Keyboard Typing on Laptop by Coverr (Coverr Licence) via Coverr\n- Woman holding a notebook and pen by Coverr (Coverr Licence) via Coverr\n- Woman opening a marketing book and turning its p by Coverr (Coverr Licence) via Coverr\n- [_Δε χόοοοορορ! (/ The Horrooor) _] by Still Moments (CC BY) via Openverse\n- camera viewfinder, recording, recording indicato by olenchic (Pixabay Licence) via Pixabay\n- notifications, social media, green screen, insta by SonicSpectrum (Pixabay Licence) via Pixabay\n- design, digital, earth, future, futuristic, glob by Gam-Ol (Pixabay Licence) via Pixabay\n- 2011. Decay in a Douglas-fir from Phaeolus schwe by R6, State &amp; Private Forest (Public domain) via Wikimedia Commons\n- couple, holding-hands, love, romance, silhouette by ghasoub (Pixabay Licence) via Pixabay",
+  "duration": 48.188998,
+  "yt_tags": [
+    "lotus",
+    "software",
+    "history",
+    "retro",
+    "computing",
+    "technology",
+    "lotus 1-2-3",
+    "shorts"
+  ],
+  "youtube_id": "UtcLas4NKys",
+  "watch_url": "https://youtube.com/shorts/UtcLas4NKys",
+  "thumbnail": "set"
+}
