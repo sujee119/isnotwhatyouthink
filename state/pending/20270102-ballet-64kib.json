@@ -1,0 +1,48 @@
+{
+  "slug": "20270102-ballet-64kib",
+  "subject": "Ballet 64KiB",
+  "hook": "BALLET 64KIB IS NOT WHAT YOU THINK",
+  "angle": "The music in the 'Ballet' 64KiB demo is synthesized by the Amiga in real-time while the demo is already playing, rather than being pre-loaded.",
+  "angle_verdict": "agree",
+  "countdown": false,
+  "countdown_arm": "without",
+  "angle_support": [
+    "So you get to watch the demo while the Amiga is still busy synthesizing the soundtrack!",
+    "Generating all the instruments takes about 17 seconds. Now I like a 64KiB intro to start quickly. I didn’t fancy watching a progress bar for 17 seconds. So I generate the first sample in one second and start the demo!"
+  ],
+  "is_person": false,
+  "topic_source": "hn",
+  "trending_on": [],
+  "title": "How Ballet 64KiB Actually Works",
+  "description": "The Ballet 64KiB demo defies expectations by generating its entire musical score in real-time. Rather than loading a massive file, the Amiga synthesizes instruments as the demo runs.",
+  "tags": [
+    "amiga",
+    "demoscene",
+    "coding",
+    "retrocomputing",
+    "programming"
+  ],
+  "narration": "BALLET 64KIB IS NOT WHAT YOU THINK You probably assume the music file is compressed and unpacked entirely before the demo begins. That is the standard approach for tight memory constraints. But this project does not pre-load a finished soundtrack. It was closer to a live performance happening inside the computer hardware. Instead of storing the massive 197-kilobyte music file, the executable contains code to synthesize instruments from scratch. The Amiga begins playback after only one second of processing. As the logo scrolls, the CPU continues generating the remaining instrument samples in real-time. By the time each sound is needed, the processor has already finished the heavy lifting. This clever trick keeps the entire audio footprint under eight kilobytes, allowing the demo to start instantly while the music is being built on the fly. The computer is not just playing a file, it is actively composing the soundtrack while you watch.",
+  "built_at": "2027-01-02T01:15:42.040214+00:00",
+  "status": "published",
+  "sources": [
+    {
+      "kind": "origin",
+      "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/"
+    }
+  ],
+  "credits": "Image credits:\n- hello, world, retro, monitor, programming, compu by Cliply (Pixabay Licence) via Pixabay\n- music, keyboard, keys, instrument, digital, blue by tommyvideo (Pixabay Licence) via Pixabay\n- file, folder, office, business, document, archiv by HazarMan (Pixabay Licence) via Pixabay\n- data, loading, display, render, screen, computer by gr8effect (Pixabay Licence) via Pixabay\n- motherboard, computer-hardware, expansion-slot,  by tommyvideo (Pixabay Licence) via Pixabay\n- digital, technology, circuit, circuit-board, net by QueThu-Art (Pixabay Licence) via Pixabay\n- axe, wood, log, stump, splitting, firewood, chop by MountainDweller (Pixabay Licence) via Pixabay\n- Live music concert by Coverr (Coverr Licence) via Coverr\n- keyboard, typing, writing, laptop, technology, c by Coverr-Free-Footage (Pixabay Licence) via Pixabay\n- dj, music, sound, note, equipment, audio, party, by tommyvideo (Pixabay Licence) via Pixabay\n- Coding technology by Coverr (Coverr Licence) via Coverr\n- City building at night by Coverr (Coverr Licence) via Coverr\n- countdown, timer, clock, time, count, display, d by motionions (Pixabay Licence) via Pixabay\n- reballing, electronics, motherboard, circuit-boa by juanrendonprod (Pixabay Licence) via Pixabay\n- cpu, intel, processor, electronics, core, techno by Danil_Shostak (Pixabay Licence) via Pixabay\n- coffee, beverage, cup, spoon, stirring, hand, ma by xBriantcx (Pixabay Licence) via Pixabay\n- cookie, chocolate chip, baked good, dessert, bak by Kidysfoodproducts (Pixabay Licence) via Pixabay\n- audio spectrum, audio equalizer, music visualiza by VFS_World (Pixabay Licence) via Pixabay\n- oscilloscope, waveform, signal, frequency, sound by tommyvideo (Pixabay Licence) via Pixabay",
+  "duration": 53.15599,
+  "yt_tags": [
+    "amiga",
+    "demoscene",
+    "coding",
+    "retrocomputing",
+    "programming",
+    "ballet 64kib",
+    "shorts"
+  ],
+  "youtube_id": "kRW0fS8Xa_8",
+  "watch_url": "https://youtube.com/shorts/kRW0fS8Xa_8",
+  "thumbnail": "set"
+}
